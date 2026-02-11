@@ -1,0 +1,19 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+env/
+
+# VSCode
+.vscode/
+
+# Data (generated / large files)
+data/debug/
+data/output/
+data/input/
+
+# OS
+.DS_Store
+Thumbs.db
